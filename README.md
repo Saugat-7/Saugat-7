@@ -12,6 +12,7 @@
 | **Terraform Project** | Automation & Integration | [👤 View Project](https://github.com/Saugat-7/Terraform-Project.git) |
 | **Continuous Delivery of Java application** | Automation & Integration | [👤 View Project](https://github.com/Saugat-7/Continuous-Integration-and-Management.git)|
 | **AI Cloud Cost Defective** | Reduces Cost Billing | [👤 View Project](https://github.com/Saugat-7/AI-Cloud-Cost-Detective.git) 
+| **GITHUB CI/CD ACTION** | Automation & Integration & Delivery | [👤 View Project](https://github.com/Saugat-7/GITHUB-CI-CD.git).|
 
 ---
 
