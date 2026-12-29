@@ -44,4 +44,4 @@
 | Certification | Issuing Organization | Type | Verification |
 |---------------|----------------------|------|--------------|
 | Decoding DevOps – From Basics to Advanced Projects with AI | Udemy | DevOps | [Verify](https://www.udemy.com/certificate/UC-398102bc-3cce-4488-a8e7-3e2210182a7d/) |
-
+|  Introduction To Cybersecurity | Cisco | Cybersecurity | [Verify](https://www.credly.com/badges/b2fa5bf9-b840-4423-bf85-3f98d99b231f) |
