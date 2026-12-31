@@ -45,3 +45,4 @@
 |---------------|----------------------|------|--------------|
 | Decoding DevOps – From Basics to Advanced Projects with AI | Udemy | DevOps | [Verify](https://www.udemy.com/certificate/UC-398102bc-3cce-4488-a8e7-3e2210182a7d/) |
 |  Introduction To Cybersecurity | Cisco | Cybersecurity | [Verify](https://www.credly.com/badges/b2fa5bf9-b840-4423-bf85-3f98d99b231f) |
+|  Cloud Practioner Essential | AWS  | Cloud | [Verify](blob:https://skillbuilder.aws/c9ff4e7d-e7dc-45bb-8810-2d5bf438192a) |
