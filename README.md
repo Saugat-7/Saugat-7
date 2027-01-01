@@ -20,7 +20,7 @@
 
 | Project | Key Focus | Repository |
 |--------|-----------|------------|
-| **AcademyBugs.com(Find Bugs)**| Manual Testing | [👤 View Project]() |
+| **AcademyBugs.com(Find Bugs)**| Manual Testing | [👤 View Project](https://github.com/Saugat-7/academybugs-manual-testing.git) |
 
 ## 🛠️ Technologies & Tools
 
