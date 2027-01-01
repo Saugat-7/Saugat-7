@@ -39,6 +39,11 @@
 ![Route 53](https://img.shields.io/badge/Route_53-8C4FFF?style=for-the-badge&logo=amazonroute53&logoColor=white)
 
 ---
+🚀 QA Projects
+
+| Project | Key Focus | Repository |
+|--------|-----------|------------|
+| **AcademyBugs.com(Find Bugs)**| Manual Testing | [👤 View Project]() |
 
 ## 🎓 Certifications
 | Certification | Issuing Organization | Type | Verification |
